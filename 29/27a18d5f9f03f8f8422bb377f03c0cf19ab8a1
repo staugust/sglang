@@ -1,30 +1,20 @@
-python/sglang/srt/managers/scheduler.py
-  s_1ee8ce80fc0fb0::t_7b0cd70ef44643 4658-4660
-  s_1ee8ce80fc0fb0::t_c3ca03f7ddf6ba 4633-4657,4661-4672,4693,4699-4701,4990
-test/registered/unit/managers/test_scheduler_held_row_admission.py
-  s_1ee8ce80fc0fb0::t_3cd601eca3095b 14-18
-  s_1ee8ce80fc0fb0::t_7b0cd70ef44643 464,469-472
-  s_1ee8ce80fc0fb0::t_a8032e19e17061 178-180
-  s_1ee8ce80fc0fb0::t_f49099c48a2acc 7,11-12,23,37-43,45,132-133,321-463,465-468,473-485
-  s_1ee8ce80fc0fb0::t_5cc4f83dffb29d 486-487
-test/registered/unit/managers/test_scheduler_running_reqs.py
-  s_1ee8ce80fc0fb0::t_997eea5008ba1b 35,419-425
 python/sglang/srt/managers/schedule_batch.py
-  s_1ee8ce80fc0fb0::t_c3ca03f7ddf6ba 2036-2038
+  h_98c09a37783ed7 2036-2038
+python/sglang/srt/managers/scheduler.py
+  h_98c09a37783ed7 4633-4672,4693,4699-4701,4990
+test/registered/unit/managers/test_scheduler_held_row_admission.py
+  h_98c09a37783ed7 7,11-12,14-18,23,37-43,45,132-133,178-180,321-487
+test/registered/unit/managers/test_scheduler_running_reqs.py
+  h_98c09a37783ed7 35,419-425
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "2927a18d5f9f03f8f8422bb377f03c0cf19ab8a1",
   "prompts": {},
-  "sessions": {
-    "s_1ee8ce80fc0fb0": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1c4c6-3dea-76b3-8b2f-682c0336597f",
-        "model": "gpt-6.1-sol"
-      },
-      "human_author": "augusto.yjh <augusto.yjh@antgroup.com>"
+  "humans": {
+    "h_98c09a37783ed7": {
+      "author": "augusto.yjh <augusto.yjh@antgroup.com>"
     }
   }
 }
