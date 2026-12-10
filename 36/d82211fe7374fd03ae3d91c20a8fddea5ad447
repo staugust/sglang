@@ -1,0 +1,14 @@
+python/sglang/srt/speculative/eagle_worker_v2.py
+  h_98c09a37783ed7 731
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "36d82211fe7374fd03ae3d91c20a8fddea5ad447",
+  "prompts": {},
+  "humans": {
+    "h_98c09a37783ed7": {
+      "author": "augusto.yjh <augusto.yjh@antgroup.com>"
+    }
+  }
+}
