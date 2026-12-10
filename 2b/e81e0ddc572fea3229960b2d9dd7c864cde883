@@ -1,0 +1,28 @@
+.github/workflows/nightly-test-npu-e2e-multi-node.yml
+  h_98c09a37783ed7 235,247-250,369-400,405,409
+python/sglang/test/ascend/e2e/run_npu_e2e_test.py
+  h_98c09a37783ed7 557,564-566,568-570,623-690,906
+python/sglang/test/ascend/e2e/run_npu_testcase.sh
+  h_98c09a37783ed7 203-211
+python/sglang/test/ascend/e2e/test_npu_accuracy_utils.py
+  h_98c09a37783ed7 25,587-589,613-618,668-673,678-680,761-766,781-784
+python/sglang/test/ascend/e2e/test_npu_multi_node_utils.py
+  h_98c09a37783ed7 1,11,20,49,346-406,453-457,482-485,491,500,525-530,546-553,562-578,582-584,610-721,807-824,906-910,1035-1052,1194-1198,1202-1204,1212-1215,1230-1238
+python/sglang/test/ascend/e2e/test_npu_performance_utils.py
+  h_98c09a37783ed7 38,410,637-643,1125,1341-1345,1369-1374,1484-1489,1494-1496,1660-1665,1682-1685
+python/sglang/test/ascend/test_ascend_utils.py
+  h_98c09a37783ed7 14,16,25,941-1152
+test/registered/npu/accuracy/glm5_3/test_npu_glm_5_3_w8a8_1p1d_32p_pcp_gpqa.py
+  h_98c09a37783ed7 1,7-10,14-18,49-61,146-159,161-164,276-318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2be81e0ddc572fea3229960b2d9dd7c864cde883",
+  "prompts": {},
+  "humans": {
+    "h_98c09a37783ed7": {
+      "author": "augusto.yjh <augusto.yjh@antgroup.com>"
+    }
+  }
+}
