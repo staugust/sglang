@@ -1,0 +1,14 @@
+docker/rocm.Dockerfile
+  h_98c09a37783ed7 76,86-88,100,124,134-136,148,325,346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b5a4fca3a6c81908af00e9ea3a82a973ac373f94",
+  "prompts": {},
+  "humans": {
+    "h_98c09a37783ed7": {
+      "author": "augusto.yjh <augusto.yjh@antgroup.com>"
+    }
+  }
+}
